@@ -1,16 +1,16 @@
-# React + Vite
+# RobotiX Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a project to replicate NITRR robotiX website with react with good animations and upgrade it. It involves modern animation like clip-path changes on scroll, navbar animation on reverse scrolling and changing texts on hovering different sections of the website.
 
-Currently, two official plugins are available:
+## Libraries Used
+1. React
+2. React-use
+3. GSAP
+4. Zustand
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Usage
+1. Clone the repositry to your local system.
+2. Run command `npm install` to install the required packages.
+3. Run `npm run dev` to open the website on `localhost`.
+4. Install the `public` data.
+5. You can see the website features.
